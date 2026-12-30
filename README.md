@@ -1,1 +1,1 @@
-Medical store websites, built from the private medical-store-sites repository. Do not edit files here: each update replaces them.
+RxPixel, built from the private medical-store-sites repository. Do not edit files here: each update replaces them.
